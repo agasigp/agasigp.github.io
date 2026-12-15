@@ -23,6 +23,7 @@ params:
   defaultTheme: auto
   disableThemeToggle: false
   dateFormat: "2 January 2006"
+  timezone: "Asia/Jakarta"
   showShareButtons: true
   showReadingTime: true
   ShowShareButtons: true
@@ -35,7 +36,7 @@ params:
     favicon: /favicon.ico
     disableHLJS: true
   homeInfoParams:
-    Title: Sugeng Rawuh
+    Title: Selamat Datang
     Content: >
       <div style="display: flex;width: 100%;">
         <!-- Foto Profil -->
@@ -114,7 +115,7 @@ outputFormats:
 
 module:
   imports:
-  - path: github.com/adityatelange/hugo-PaperMod
+    - path: github.com/adityatelange/hugo-PaperMod
 
 menu:
   main:

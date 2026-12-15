@@ -9,7 +9,7 @@ title: Sedia Payung Sebelum Hujan
 url: /sedia-payung-sebelum-hujan
 cover:
   alt: Sedia payung sebelum hujan
-  image: https://scontent.fsrg9-1.fna.fbcdn.net/v/t39.30808-6/464294302_8965475433501110_76958309914490795_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=0b6b33&_nc_eui2=AeGCZxbNTmaKPxuyafZD_bJxJebLNdD9AYAl5ss10P0BgOVhzkoj7r2ouwalD6xB2-c&_nc_ohc=BecUAD8JERgQ7kNvwE9h4WX&_nc_oc=AdkQ-GDaZq6BP_zHglWLiPUTKtTrK9IBvXGCHvzkfrhFIS_jXGrIma0WiSMPUvD33Bo&_nc_zt=23&_nc_ht=scontent.fsrg9-1.fna&_nc_gid=Q131neiFE2Is2dSCBEnBRg&oh=00_AfGmz8p0wBmdIgq9uFPlS7SQseL7cQqPg3rZVbHYwr9UQQ&oe=68127C47
+  image: /img/payung.jpeg
 
 ---
 Sedia payung☂ sebelum hujan⛈. Pasti teman-teman sekalian sudah pernah mendengar dan mengerti maksud peribahasa tersebut. Kita harus selalu waspada sebelum segala sesuatu terjadi, mengantisipasi masalah sebelum masalah tersebut itu terjadi. Salah satunya adalah mengenai kesiapan kita terhadap penanganan data, terutama data digital.
