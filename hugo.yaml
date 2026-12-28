@@ -1,4 +1,5 @@
 baseURL: https://www.agasigp.web.id
+googleAnalytics: G-NB6RZ7MCL7
 locale: id-ID
 title: Agasi GP Blog
 theme: PaperMod
@@ -84,6 +85,8 @@ params:
     icon: icon.png
     iconHeight: 35
   analytics:
+    google:
+      SiteVerificationTag: eAltXqdlO-vp1RkHotsuCdpBEQsZreBevSEmEkr1x3A
     posthog:
       id: phc_rcBKxyFPTGsiANdXbncUTEoCWdoSvRJPrRXTCnr8RWx
 
