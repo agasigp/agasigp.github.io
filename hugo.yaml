@@ -1,4 +1,5 @@
 baseURL: https://www.agasigp.web.id
+googleAnalytics: G-NB6RZ7MCL7
 locale: id-ID
 title: Agasi GP Blog
 theme: PaperMod
@@ -35,23 +36,13 @@ params:
   assets:
     favicon: /favicon.ico
     disableHLJS: true
+    theme_color: "#05070a"
   homeInfoParams:
     Title: Selamat Datang
     Content: >
-      <div style="display: flex;width: 100%;">
-        <!-- Foto Profil -->
-        <div style="flex: 1; display: flex; justify-content: center; align-items: center;">
-            <img src="/img/cropped-agasi.jpg" alt="Foto Profil" style="width:65%;border-radius: 50%; object-fit: cover;">
-        </div>
-        
-        <!-- Deskripsi Profil -->
-        <div style="flex: 2;">
-            <strong>Agasi Gilang Persada</strong>
-            <p margin-top: 8px;">
-              Tukang ketik kode buat bikin web ⌨ | Pengguna 🐧sehari-hari | Penggemar MotoGP🏍 & F1🏎 | Ada pertanyaan? Hubungi kontak dibawah ini⬇
-            </p>
-        </div>
-      </div>
+      **Agasi Gilang Persada**
+
+      Tukang ketik kode buat bikin web ⌨ | Pengguna 🐧 sehari-hari | Penggemar MotoGP 🏍 dan F1 🏎 | Ada pertanyaan? Hubungi kontak di bawah ini.
   socialIcons: # optional
     - name: "x"
       url: "https://x.com/agasigp"
@@ -84,6 +75,8 @@ params:
     icon: icon.png
     iconHeight: 35
   analytics:
+    google:
+      SiteVerificationTag: eAltXqdlO-vp1RkHotsuCdpBEQsZreBevSEmEkr1x3A
     posthog:
       id: phc_rcBKxyFPTGsiANdXbncUTEoCWdoSvRJPrRXTCnr8RWx
 

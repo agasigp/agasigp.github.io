@@ -51,6 +51,5 @@ Thumbs.db
 
 # Node.js dependencies (if applicable)
 node_modules/
-package-lock.json
 yarn.lock
 pnpm-lock.yaml

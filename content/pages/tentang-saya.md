@@ -4,6 +4,22 @@ date: "2012-07-08T05:07:59+00:00"
 guid: http://agasigp.web.id/?page_id=2
 title: Tentang Saya
 url: /about/
+description: "Web developer asal Purwokerto dengan lebih dari satu dekade pengalaman membangun aplikasi web."
+profileSummary: "Saya menulis kode untuk membangun aplikasi web yang andal, mudah digunakan, dan siap berkembang."
+portfolio:
+  - name: "PT AIFARM TEKNOLOGI AGRIKULTUR"
+    role: "Freelance Fullstack Web Developer"
+    url: "https://aifarm.id/"
+  - name: "CV Inolabs Indonesia"
+    role: "Fullstack Developer"
+    url: "https://aifarm.id/"
+  - name: "PT Tekno Global Infotama"
+    role: "Fullstack Developer"
+    url: "https://technosmart.id/"
+  - name: "PT Layana Computindo Sentratama"
+    role: "Fullstack Developer"
+    url: "https://layana.id/"
+cvUrl: "https://s.id/CV_AgasiGP"
 ---
 
 <img src="/img/cropped-agasi.jpg" style="display: block;margin-left: auto;margin-right: auto;" />
